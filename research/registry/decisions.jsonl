@@ -16442,3 +16442,8 @@
 {"action": "PROMOTE-GATED", "by": "governor", "key": "CAD_JPY|ny|mr2_bb_reversion_short", "seq": 18689, "t": "2026-11-30T23:38:13.638134+00:00", "why": "allow_promotions=false"}
 {"action": "PROMOTE-GATED", "by": "governor", "key": "AUD_USD|ny|echo_box_fade_short_g_dial", "seq": 18690, "t": "2026-11-30T23:38:13.638134+00:00", "why": "allow_promotions=false"}
 {"action": "PROMOTE-GATED", "by": "governor", "key": "USD_CHF|ny|mr2_bb_reversion_short_g_dial_counter_long", "seq": 18691, "t": "2026-11-30T23:38:13.638134+00:00", "why": "allow_promotions=false"}
+{"action": "PROMOTE-GATED-TRUTH", "by": "governor", "key": "USD_CHF|london|orb_fade_counter_long", "seq": 18692, "t": "2026-12-01T00:38:12.146538+00:00", "truth_gate": {"broker_usd": -9.07, "fills": 2, "virtual_pips_per_cycle": 14.2}, "why": "vc +14.2p/cyc CONTRADICTS broker $-9.07 over 2 fill(s) \u2014 sim proven wrong here"}
+{"action": "PROMOTE-GATED-TRUTH", "by": "governor", "key": "USD_JPY|ny|orb_fade_short", "seq": 18693, "t": "2026-12-01T00:38:12.146538+00:00", "truth_gate": {"broker_usd": -2.89, "fills": 17, "virtual_pips_per_cycle": 8.5}, "why": "vc +8.5p/cyc CONTRADICTS broker $-2.89 over 17 fill(s) \u2014 sim proven wrong here"}
+{"action": "PROMOTE-GATED", "by": "governor", "key": "CAD_JPY|ny|mr2_bb_reversion_short", "seq": 18694, "t": "2026-12-01T00:38:12.146538+00:00", "why": "allow_promotions=false"}
+{"action": "PROMOTE-GATED", "by": "governor", "key": "AUD_USD|ny|echo_box_fade_short_g_dial", "seq": 18695, "t": "2026-12-01T00:38:12.146538+00:00", "why": "allow_promotions=false"}
+{"action": "PROMOTE-GATED", "by": "governor", "key": "USD_CHF|ny|mr2_bb_reversion_short_g_dial_counter_long", "seq": 18696, "t": "2026-12-01T00:38:12.146538+00:00", "why": "allow_promotions=false"}
