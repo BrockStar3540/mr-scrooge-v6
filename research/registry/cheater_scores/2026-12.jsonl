@@ -1,0 +1,9 @@
+{"date": "2026-12-01", "eligible": true, "heat": null, "key": "AUD_CAD|london|rg1_range_scalp_short_g_bb3", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-01", "eligible": true, "heat": null, "key": "AUD_CAD|london|trend_pullback_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-01", "eligible": true, "heat": null, "key": "AUD_JPY|ny|rg1_range_scalp_short_g_bb3", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-01", "eligible": true, "heat": null, "key": "AUD_USD|london|ninja_flag_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-01", "eligible": true, "heat": null, "key": "AUD_USD|ny|echo_box_fade_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-01", "eligible": true, "heat": null, "key": "EUR_CHF|ny|rg1_range_scalp_short_g_bb3", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-01", "eligible": false, "heat": null, "key": "EUR_USD|ny|ninja_stab_fade_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-01", "eligible": false, "heat": null, "key": "USD_JPY|london|rg1_range_scalp_counter_long_g_dial_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-01", "eligible": true, "heat": null, "key": "USD_JPY|ny|mr2_bb_reversion_short_g_dial_counter_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
