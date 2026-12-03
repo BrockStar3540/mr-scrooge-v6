@@ -1197,3 +1197,4 @@ close_utc,instrument,direction,units,realized_usd,source
 2026-11-27T07:16:44Z,EUR_CAD,short,1327,0.46,parent
 2026-11-27T08:01:45Z,EUR_CHF,long,884,0.42,parent
 2026-12-02T08:01:44Z,EUR_CHF,long,895,0.42,parent
+2026-12-03T10:26:03Z,EUR_CHF,long,898,0.42,popper
