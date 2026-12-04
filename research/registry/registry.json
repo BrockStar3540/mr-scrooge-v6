@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Public copy of the Bar Governor's hypothesis registry. See research/registry/README.md.",
- "registry_mtime": "2026-12-04T09:35:10.968298+00:00",
+ "registry_mtime": "2026-12-04T10:35:10.298539+00:00",
  "board_generated": "2026-12-04T09:04:23.495644+00:00",
  "bar_scores_since": "2026-10-21T20:49:20+00:00",
  "counts": {
@@ -16,7 +16,7 @@
    "PROBE": 3,
    "SHADOW": 1774
   },
-  "decisions_published": 16894,
+  "decisions_published": 16899,
   "dry_run_rows": 2319,
   "unparseable_rows": 0
  },
@@ -12376,10 +12376,10 @@
    "decisions": {
     "ERA-RESET": 1,
     "FAM-GEAR-CHANGE": 1,
-    "PROMOTE-GATED": 149
+    "PROMOTE-GATED": 150
    },
    "last_decision": {
-    "t": "2026-12-04T09:41:59.255861+00:00",
+    "t": "2026-12-04T10:41:32.119025+00:00",
     "action": "PROMOTE-GATED"
    },
    "snapshot_runs": {
@@ -31879,10 +31879,10 @@
     "GOVERNOR-FLIP": 1,
     "OPERATOR-FLIP": 1,
     "PROMOTE": 1,
-    "PROMOTE-GATED": 65
+    "PROMOTE-GATED": 66
    },
    "last_decision": {
-    "t": "2026-12-04T09:41:59.255861+00:00",
+    "t": "2026-12-04T10:41:32.119025+00:00",
     "action": "PROMOTE-GATED"
    },
    "snapshot_runs": {
@@ -71983,10 +71983,10 @@
     "FAM-GEAR-CHANGE": 4,
     "GOVERNOR-FLIP": 2,
     "PROMOTE": 1,
-    "PROMOTE-GATED-TRUTH": 178
+    "PROMOTE-GATED-TRUTH": 179
    },
    "last_decision": {
-    "t": "2026-12-04T09:41:59.255861+00:00",
+    "t": "2026-12-04T10:41:32.119025+00:00",
     "action": "PROMOTE-GATED-TRUTH"
    },
    "snapshot_runs": {
@@ -73731,10 +73731,10 @@
    "decisions": {
     "ERA-RESET": 1,
     "FAM-GEAR-CHANGE": 1,
-    "PROMOTE-GATED": 88
+    "PROMOTE-GATED": 89
    },
    "last_decision": {
-    "t": "2026-12-04T09:41:59.255861+00:00",
+    "t": "2026-12-04T10:41:32.119025+00:00",
     "action": "PROMOTE-GATED"
    },
    "snapshot_runs": {
@@ -81559,10 +81559,10 @@
     "GOVERNOR-FLIP": 2,
     "GRADUATE": 1,
     "OPERATOR-FLIP": 3,
-    "PROMOTE-GATED-TRUTH": 241
+    "PROMOTE-GATED-TRUTH": 242
    },
    "last_decision": {
-    "t": "2026-12-04T09:41:59.255861+00:00",
+    "t": "2026-12-04T10:41:32.119025+00:00",
     "action": "PROMOTE-GATED-TRUTH"
    },
    "snapshot_runs": {
