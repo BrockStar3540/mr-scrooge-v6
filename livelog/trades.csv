@@ -1199,3 +1199,4 @@ close_utc,instrument,direction,units,realized_usd,source
 2026-12-02T08:01:44Z,EUR_CHF,long,895,0.42,parent
 2026-12-03T10:26:03Z,EUR_CHF,long,898,0.42,popper
 2026-12-03T15:33:10Z,EUR_CHF,long,898,0.42,popper
+2026-12-04T06:25:19Z,EUR_CHF,long,899,-1.75,parent
