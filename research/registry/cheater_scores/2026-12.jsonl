@@ -34,3 +34,12 @@
 {"date": "2026-12-03", "eligible": true, "heat": null, "key": "USD_JPY|london|ninja_amp_break_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
 {"date": "2026-12-03", "eligible": true, "heat": null, "key": "USD_JPY|london|shark_momo_run_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
 {"date": "2026-12-03", "eligible": false, "heat": null, "key": "USD_JPY|ny|ninja_stack_break_counter_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-04", "eligible": false, "heat": null, "key": "AUD_USD|ny|orb_fade_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-04", "eligible": false, "heat": null, "key": "AUD_USD|ny|shark_adr_late_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-04", "eligible": false, "heat": -0.04, "key": "EUR_CHF|asia|rg1_range_scalp_counter_long", "n_cycles": 6, "promoted": false, "status": "ACTIVE", "trust": 0.023}
+{"date": "2026-12-04", "eligible": true, "heat": null, "key": "EUR_JPY|ny|ninja_stack_break_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-04", "eligible": true, "heat": null, "key": "EUR_USD|ny|shark_momo_run_counter_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-04", "eligible": true, "heat": null, "key": "GBP_USD|asia|echo_box_fade_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-04", "eligible": true, "heat": null, "key": "GBP_USD|asia|pwl_fade_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-04", "eligible": true, "heat": null, "key": "GBP_USD|ny|rg1_range_scalp_counter_long_g_dial", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-04", "eligible": true, "heat": null, "key": "USD_CHF|asia|shark_fade_mid_counter_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
