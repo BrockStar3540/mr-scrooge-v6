@@ -23914,3 +23914,4 @@
 {"block_lcb": -2.1, "codes": ["LCB", "FDR"], "days": 24, "key": "USD_JPY|ny|echo_box_fade_short", "n": 54, "net_avg": 2.3, "promotable": false, "q": 0.94503, "status": "SHADOW", "strikes": 0, "t": "2026-12-06T05:19:15.754908+00:00"}
 {"block_lcb": -1.69, "codes": ["AVG", "LCB", "RECENT", "FDR"], "days": 23, "key": "USD_JPY|ny|echo_box_fade_short_g_dial", "n": 45, "net_avg": 1.5, "promotable": false, "q": 0.94503, "status": "SHADOW", "strikes": 0, "t": "2026-12-06T05:19:15.754908+00:00"}
 {"block_lcb": -2.09, "codes": ["LCB", "FDR"], "days": 17, "key": "USD_JPY|ny|ps_ceil_fade_short_g_appr", "n": 32, "net_avg": 4.25, "promotable": false, "q": 0.8452, "status": "SHADOW", "strikes": 0, "t": "2026-12-06T05:19:15.754908+00:00"}
+{"block_lcb": null, "codes": [], "days": null, "key": "NZD_USD|london|echo_box_fade_counter_short", "n": null, "net_avg": null, "promotable": null, "q": null, "status": "SHADOW", "strikes": null, "t": "2026-12-06T07:11:14.402367+00:00"}
