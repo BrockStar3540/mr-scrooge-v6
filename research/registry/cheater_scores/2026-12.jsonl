@@ -54,3 +54,11 @@
 {"date": "2026-12-07", "eligible": false, "heat": 0.014, "key": "EUR_CHF|asia|rg1_range_scalp_counter_long", "n_cycles": 7, "promoted": false, "status": "ACTIVE", "trust": 0.032}
 {"date": "2026-12-07", "eligible": true, "heat": null, "key": "EUR_USD|asia|echo_box_fade_counter_long_g_dial_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
 {"date": "2026-12-07", "eligible": true, "heat": null, "key": "USD_JPY|london|ninja_flag_counter_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-08", "eligible": false, "heat": null, "key": "AUD_JPY|ny|ninja_amp_break_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-08", "eligible": true, "heat": null, "key": "AUD_USD|asia|orb_fade_counter_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-08", "eligible": true, "heat": null, "key": "AUD_USD|asia|orb_fade_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-08", "eligible": true, "heat": null, "key": "AUD_USD|asia|pwl_fade_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-08", "eligible": true, "heat": null, "key": "AUD_USD|ny|orb_fade_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-08", "eligible": false, "heat": 0.027, "key": "EUR_CAD|asia|rg1_range_scalp_short", "n_cycles": 9, "promoted": false, "status": "PROBE", "trust": 0.085}
+{"date": "2026-12-08", "eligible": true, "heat": null, "key": "EUR_CAD|ny|rg1_range_scalp_short_g_bb3_counter_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-08", "eligible": false, "heat": 0.043, "key": "EUR_CHF|asia|rg1_range_scalp_counter_long", "n_cycles": 9, "promoted": false, "status": "ACTIVE", "trust": 0.043}
