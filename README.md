@@ -24,13 +24,13 @@
 | Window | Trades | Win rate | vs all-time | Net P/L |
 |---|---:|---:|---:|---:|
 | **All-time** | 1207 | **78.2%** | — | −$1,642.19 |
-| Last 90 days | 702 | **76.8%** | ▼ −1.4 pts | −$845.58 |
+| Last 90 days | 701 | **76.7%** | ▼ −1.5 pts | −$849.49 |
 | Last 60 days | 312 | **74.7%** | ▼ −3.5 pts | −$394.50 |
 | Last 30 days | 31 | **83.9%** | ▲ +5.7 pts | −$5.92 |
-| Last 15 days | 14 | **92.9%** | ▲ +14.6 pts | +$3.21 |
+| Last 15 days | 13 | **92.3%** | ▲ +14.1 pts | +$2.99 |
 | Last 7 days | 8 | **87.5%** | ▲ +9.3 pts | +$1.05 |
 
-<sub>Every closed live trade (parents + poppers); a win = realized P/L > 0. Windows count back from 2026-12-10 11:15 UTC by close time; refreshed hourly with each new close.</sub>
+<sub>Every closed live trade (parents + poppers); a win = realized P/L > 0. Windows count back from 2026-12-10 12:15 UTC by close time; refreshed hourly with each new close.</sub>
 
 > **🔴 REAL-MONEY track record** — $2,500 live stake since 2026-07-29, cut over after the [100-trade practice test](docs/FORWARD_TEST_100_REPORT.md) (+10.54%, pre-registered protocol). range-sized wide-stop ratchet · SL 40/50/60 · two-phase: engage +5 → lock +4, steps +7/+9/… → lock −2 + Party Package popper grids · 15%/trade · 6 max (449 popper trades in the record), auto-updated hourly from **broker-verified fills** ([trades](livelog/trades.csv) · [equity](livelog/equity.csv)). Small sample, honest record — some trades sit red for days under the wide stops before exiting green; that is the design, not a malfunction. Prior configs and the −84% research tuition: [the history](docs/SCROOGE_HISTORY.md). The concluded practice record is archived at [forward-test-100/](https://github.com/BrockStar3540/mr-scrooge-v6/tree/main/forward-test-100).
 <!-- LIVE_BALANCE_END -->
