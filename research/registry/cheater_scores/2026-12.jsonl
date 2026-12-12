@@ -74,3 +74,8 @@
 {"date": "2026-12-10", "eligible": false, "heat": 0.04, "key": "EUR_CAD|asia|rg1_range_scalp_short", "n_cycles": 10, "promoted": false, "status": "PROBE", "trust": 0.081}
 {"date": "2026-12-10", "eligible": true, "heat": null, "key": "EUR_CHF|london|rg1_range_scalp_short_g_bb3", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
 {"date": "2026-12-10", "eligible": true, "heat": null, "key": "USD_CAD|ny|ninja_amp_break_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-11", "eligible": true, "heat": null, "key": "AUD_USD|london|echo_box_fade_short_g_bb3", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-11", "eligible": true, "heat": null, "key": "AUD_USD|london|ninja_stack_break_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-11", "eligible": true, "heat": null, "key": "AUD_USD|london|ninja_stack_break_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-11", "eligible": true, "heat": null, "key": "AUD_USD|ny|shark_adr_late_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-11", "eligible": true, "heat": null, "key": "NZD_USD|london|trend_pullback_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
