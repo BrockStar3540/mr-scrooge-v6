@@ -50627,3 +50627,4 @@
 {"block_lcb": -2.61, "codes": ["LCB", "FDR"], "days": 9, "key": "USD_CAD|ny|shark_adr_late_counter_long", "n": 18, "net_avg": 3.39, "promotable": false, "q": 0.81088, "status": "SHADOW", "strikes": 0, "t": "2026-12-13T05:13:26.710060+00:00"}
 {"block_lcb": -1.32, "codes": ["AVG", "LCB", "FDR"], "days": 17, "key": "USD_CAD|ny|shark_fade_mid_long", "n": 30, "net_avg": -0.43, "promotable": false, "q": 0.76076, "status": "SHADOW", "strikes": 0, "t": "2026-12-13T05:13:26.710060+00:00"}
 {"block_lcb": -7.96, "codes": ["AVG", "LCB", "FDR"], "days": 13, "key": "USD_CAD|ny|tc_vwapbb_long", "n": 18, "net_avg": -1.61, "promotable": false, "q": 1.0, "status": "SHADOW", "strikes": 0, "t": "2026-12-13T05:13:26.710060+00:00"}
+{"block_lcb": -9.5, "codes": ["AVG", "LCB", "FDR"], "days": 14, "key": "GBP_CAD|asia|echo_box_fade_counter_short", "n": 22, "net_avg": -2.23, "promotable": false, "q": 1.0, "status": "SHADOW", "strikes": 0, "t": "2026-12-13T22:17:24.345904+00:00"}
