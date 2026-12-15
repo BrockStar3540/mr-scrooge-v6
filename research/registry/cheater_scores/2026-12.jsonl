@@ -83,3 +83,4 @@
 {"date": "2026-12-12", "eligible": false, "heat": null, "key": "EUR_USD|asia|es_breakout_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
 {"date": "2026-12-12", "eligible": false, "heat": null, "key": "GBP_USD|asia|orb_fade_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
 {"date": "2026-12-12", "eligible": false, "heat": null, "key": "USD_CAD|london|echo_box_fade_counter_long_g_dial_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-14", "eligible": true, "heat": null, "key": "EUR_JPY|ny|ninja_stack_break_counter_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
