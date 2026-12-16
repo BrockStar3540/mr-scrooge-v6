@@ -13,7 +13,7 @@
 <!-- LIVE_BALANCE_START -->
 <div align="center">
 
-![status](https://img.shields.io/badge/status-LIVE-3fb950?style=flat-square) ![P/L](https://img.shields.io/badge/P/L-−%241,646.23_(--65.85%25)-f85149?style=flat-square) ![trades](https://img.shields.io/badge/trades-948/1211_green-3fb950?style=flat-square) ![open](https://img.shields.io/badge/open-3_(−%245)-58a6ff?style=flat-square)
+![status](https://img.shields.io/badge/status-LIVE-3fb950?style=flat-square) ![P/L](https://img.shields.io/badge/P/L-−%241,644.90_(--65.80%25)-f85149?style=flat-square) ![trades](https://img.shields.io/badge/trades-949/1212_green-3fb950?style=flat-square) ![open](https://img.shields.io/badge/open-2_(−%244)-58a6ff?style=flat-square)
 
 [![live track record](livelog/equity.svg)](livelog/trades.csv)
 
@@ -23,16 +23,16 @@
 
 | Window | Trades | Win rate | vs all-time | Net P/L |
 |---|---:|---:|---:|---:|
-| **All-time** | 1211 | **78.3%** | — | −$1,641.20 |
-| Last 90 days | 638 | **77.1%** | ▼ −1.2 pts | −$520.53 |
-| Last 60 days | 251 | **74.9%** | ▼ −3.4 pts | −$441.07 |
-| Last 30 days | 29 | **86.2%** | ▲ +7.9 pts | −$2.53 |
-| Last 15 days | 14 | **92.9%** | ▲ +14.6 pts | +$2.88 |
-| Last 7 days | 5 | **100.0%** | ▲ +21.7 pts | +$1.36 |
+| **All-time** | 1212 | **78.3%** | — | −$1,640.79 |
+| Last 90 days | 636 | **77.0%** | ▼ −1.3 pts | −$525.73 |
+| Last 60 days | 252 | **75.0%** | ▼ −3.3 pts | −$440.66 |
+| Last 30 days | 30 | **86.7%** | ▲ +8.4 pts | −$2.12 |
+| Last 15 days | 15 | **93.3%** | ▲ +15.0 pts | +$3.29 |
+| Last 7 days | 6 | **100.0%** | ▲ +21.7 pts | +$1.77 |
 
-<sub>Every closed live trade (parents + poppers); a win = realized P/L > 0. Windows count back from 2026-12-16 16:15 UTC by close time; refreshed hourly with each new close.</sub>
+<sub>Every closed live trade (parents + poppers); a win = realized P/L > 0. Windows count back from 2026-12-16 17:15 UTC by close time; refreshed hourly with each new close.</sub>
 
-> **🔴 REAL-MONEY track record** — $2,500 live stake since 2026-07-29, cut over after the [100-trade practice test](docs/FORWARD_TEST_100_REPORT.md) (+10.54%, pre-registered protocol). range-sized wide-stop ratchet · SL 40/50/60 · two-phase: engage +5 → lock +4, steps +7/+9/… → lock −2 + Party Package popper grids · 15%/trade · 6 max (450 popper trades in the record), auto-updated hourly from **broker-verified fills** ([trades](livelog/trades.csv) · [equity](livelog/equity.csv)). Small sample, honest record — some trades sit red for days under the wide stops before exiting green; that is the design, not a malfunction. Prior configs and the −84% research tuition: [the history](docs/SCROOGE_HISTORY.md). The concluded practice record is archived at [forward-test-100/](https://github.com/BrockStar3540/mr-scrooge-v6/tree/main/forward-test-100).
+> **🔴 REAL-MONEY track record** — $2,500 live stake since 2026-07-29, cut over after the [100-trade practice test](docs/FORWARD_TEST_100_REPORT.md) (+10.54%, pre-registered protocol). range-sized wide-stop ratchet · SL 40/50/60 · two-phase: engage +5 → lock +4, steps +7/+9/… → lock −2 + Party Package popper grids · 15%/trade · 6 max (451 popper trades in the record), auto-updated hourly from **broker-verified fills** ([trades](livelog/trades.csv) · [equity](livelog/equity.csv)). Small sample, honest record — some trades sit red for days under the wide stops before exiting green; that is the design, not a malfunction. Prior configs and the −84% research tuition: [the history](docs/SCROOGE_HISTORY.md). The concluded practice record is archived at [forward-test-100/](https://github.com/BrockStar3540/mr-scrooge-v6/tree/main/forward-test-100).
 <!-- LIVE_BALANCE_END -->
 
 ---

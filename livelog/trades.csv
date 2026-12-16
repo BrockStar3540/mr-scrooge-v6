@@ -1210,3 +1210,4 @@ close_utc,instrument,direction,units,realized_usd,source
 2026-12-15T09:41:15Z,GBP_USD,short,456,0.18,parent
 2026-12-16T10:40:15Z,GBP_USD,short,458,0.18,parent
 2026-12-16T13:44:39Z,EUR_CHF,long,911,0.40,popper
+2026-12-16T17:09:49Z,EUR_CHF,long,913,0.41,popper
