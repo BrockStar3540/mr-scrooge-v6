@@ -94,3 +94,9 @@
 {"date": "2026-12-15", "eligible": true, "heat": null, "key": "USD_CHF|asia|pwh_fade_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
 {"date": "2026-12-15", "eligible": true, "heat": null, "key": "USD_JPY|asia|pwh_fade_counter_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
 {"date": "2026-12-15", "eligible": true, "heat": null, "key": "USD_JPY|ny|ninja_stab_fade_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-16", "eligible": true, "heat": null, "key": "AUD_JPY|london|ninja_stab_fade_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-16", "eligible": false, "heat": null, "key": "AUD_USD|ny|ninja_stab_fade_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-16", "eligible": true, "heat": null, "key": "GBP_USD|asia|orb_fade_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-16", "eligible": false, "heat": 0.055, "key": "GBP_USD|london|timing_lean_30", "n_cycles": 5, "promoted": false, "status": "PROBE", "trust": -0.046}
+{"date": "2026-12-16", "eligible": true, "heat": null, "key": "USD_CAD|london|ninja_stack_break_counter_short", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
+{"date": "2026-12-16", "eligible": true, "heat": null, "key": "USD_JPY|london|ninja_stack_break_long", "n_cycles": 0, "promoted": false, "status": "SHADOW", "trust": null}
