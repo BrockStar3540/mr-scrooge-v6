@@ -20119,3 +20119,6 @@
 {"action": "PROMOTE-GATED", "by": "governor", "key": "GBP_USD|london|rg1_range_scalp_short", "seq": 22923, "t": "2026-12-22T12:38:52.078685+00:00", "why": "allow_promotions=false"}
 {"action": "PROMOTE-GATED", "by": "governor", "key": "AUD_JPY|ny|shark_adr_late_counter_short", "seq": 22924, "t": "2026-12-22T12:38:52.078685+00:00", "why": "allow_promotions=false"}
 {"action": "PROMOTE-GATED", "by": "governor", "key": "USD_CHF|london|orb_fade_counter_long", "seq": 22925, "t": "2026-12-22T12:38:52.078685+00:00", "why": "allow_promotions=false"}
+{"action": "PROMOTE-GATED", "by": "governor", "key": "GBP_USD|london|rg1_range_scalp_short", "seq": 22929, "t": "2026-12-22T13:38:41.394163+00:00", "why": "allow_promotions=false"}
+{"action": "PROMOTE-GATED", "by": "governor", "key": "AUD_JPY|ny|shark_adr_late_counter_short", "seq": 22930, "t": "2026-12-22T13:38:41.394163+00:00", "why": "allow_promotions=false"}
+{"action": "PROMOTE-GATED", "by": "governor", "key": "USD_CHF|london|orb_fade_counter_long", "seq": 22931, "t": "2026-12-22T13:38:41.394163+00:00", "why": "allow_promotions=false"}
