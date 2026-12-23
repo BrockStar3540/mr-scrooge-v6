@@ -1,5 +1,7 @@
 # Contributing
 
+> **This project was shut down on 2026-12-23 and no longer takes contributions.** Fork it if you like; see the [README](README.md) for why it ended.
+
 Outside ideas are genuinely welcome — the whole point of publishing this repo
 and its research archive is to let people attack the conclusions.
 

@@ -1,5 +1,8 @@
 # Live test: the bad-day gate
 
+> **Ended undecided, 2026-12-23.** The bot was shut down before this test reached its 150 trades: 35 trades closed after the gate went
+> live (28 wins, −$13.27). By the frozen rule below, that is inconclusive.
+
 **Registered 2026-11-13, before any gate-era trade closed. Live since 2026-11-13 03:11 UTC (v6.32.0).**
 Theory and evidence: [the insurance-seller paper](papers/PAPER_insurance_seller_theory_2026-11-13.md).
 

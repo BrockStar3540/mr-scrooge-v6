@@ -4,6 +4,11 @@ Notable changes to Mr. Scrooge. Format loosely follows [Keep a Changelog](https:
 The full narrative history lives in [docs/SCROOGE_HISTORY.md](docs/SCROOGE_HISTORY.md) and the
 [Book of Bugs](docs/BOOK_OF_BUGS.md); this file tracks the public-repo era.
 
+## [Final] — 2026-12-23 — Shut down for good
+
+The live bot was stopped and removed from its server. Final real-money record: 1,215 V6 trades, 78.2% winners, −$1,647.53
+realized, $726.22 left. README rewritten as a closing report; no code changed. No further releases.
+
 ## [6.32.0] — 2026-11-13 — Bad-day entry gate (experiment)
 
 New hot-reloaded filter, `config/day_gate.py` + `config/day_gate.json` ("enabled": false turns it off, no

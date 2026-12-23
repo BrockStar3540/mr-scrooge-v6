@@ -2,58 +2,100 @@
 
 # Mr. Scrooge V6
 
-### A forex bot that puts strategies on trial, and keeps only the ones that win with real money.
+### A forex bot that put strategies on trial with real money. In the end, none of them beat the spread.
 
-*An open-source **Python** trading bot for **OANDA**, trading a **real-money account** since 2026-07-29. About 1,600 mechanical setups stamp live markets as zero-risk shadows across 18 pairs. A setup holds a live seat only while **its own broker fills** keep up with the standard set by the bot's best live performers. The record below is broker-verified and updates every hour.*
-
-![license](https://img.shields.io/badge/license-Apache--2.0-808a94) &nbsp; ![account](https://img.shields.io/badge/account-OANDA_LIVE_·_real_money-f85149) &nbsp; [![tests](https://github.com/BrockStar3540/mr-scrooge-v6/actions/workflows/tests.yml/badge.svg)](https://github.com/BrockStar3540/mr-scrooge-v6/actions/workflows/tests.yml) &nbsp; [![governor](https://img.shields.io/badge/governor-broker--truth_standard-58a6ff)](#how-a-setup-keeps-its-seat) &nbsp; [![practice test](https://img.shields.io/badge/100--trade_practice_test-%2B10.54%25-3fb950)](docs/FORWARD_TEST_100_REPORT.md)
+![status](https://img.shields.io/badge/status-SHUT_DOWN_2026--12--23-808a94) &nbsp; ![result](https://img.shields.io/badge/real_money-−%242%2C070-f85149) &nbsp; ![license](https://img.shields.io/badge/license-Apache--2.0-808a94) &nbsp; [![tests](https://github.com/BrockStar3540/mr-scrooge-v6/actions/workflows/tests.yml/badge.svg)](https://github.com/BrockStar3540/mr-scrooge-v6/actions/workflows/tests.yml)
 
 </div>
 
-<!-- LIVE_BALANCE_START -->
-<div align="center">
+> ## 🛑 This project is shut down
+>
+> **We turned Mr. Scrooge off for good on December 23, 2026.** We tried everything we could think of, we gave it time, and at the end of the day we could not beat the market or the spread.
+>
+> The bot is stopped and nothing here is maintained. The code, every trade, every bug and every failed idea stay public, because an honest losing record is worth more than another screenshot of a winning week. **Please don't run this with real money.**
 
-![status](https://img.shields.io/badge/status-LIVE-3fb950?style=flat-square) ![P/L](https://img.shields.io/badge/P/L-−%241,647.73_(--65.91%25)-f85149?style=flat-square) ![trades](https://img.shields.io/badge/trades-950/1215_green-3fb950?style=flat-square) ![open](https://img.shields.io/badge/open-0_(%2B%240)-58a6ff?style=flat-square)
-
-[![live track record](livelog/equity.svg)](livelog/trades.csv)
-
-</div>
-
-#### Win rate: all-time vs. recent
-
-| Window | Trades | Win rate | vs all-time | Net P/L |
-|---|---:|---:|---:|---:|
-| **All-time** | 1215 | **78.2%** | — | −$1,647.53 |
-| Last 90 days | 614 | **76.7%** | ▼ −1.5 pts | −$538.31 |
-| Last 60 days | 239 | **75.3%** | ▼ −2.9 pts | −$407.01 |
-| Last 30 days | 27 | **81.5%** | ▲ +3.3 pts | −$8.40 |
-| Last 15 days | 14 | **85.7%** | ▲ +7.5 pts | −$2.96 |
-| Last 7 days | 8 | **75.0%** | ▼ −3.2 pts | −$5.34 |
-
-<sub>Every closed live trade (parents + poppers); a win = realized P/L > 0. Windows count back from 2026-12-19 15:15 UTC by close time; refreshed hourly with each new close.</sub>
-
-> **🔴 REAL-MONEY track record** — $2,500 live stake since 2026-07-29, cut over after the [100-trade practice test](docs/FORWARD_TEST_100_REPORT.md) (+10.54%, pre-registered protocol). range-sized wide-stop ratchet · SL 40/50/60 · two-phase: engage +5 → lock +4, steps +7/+9/… → lock −2 + Party Package popper grids · 15%/trade · 6 max (453 popper trades in the record), auto-updated hourly from **broker-verified fills** ([trades](livelog/trades.csv) · [equity](livelog/equity.csv)). Small sample, honest record — some trades sit red for days under the wide stops before exiting green; that is the design, not a malfunction. Prior configs and the −84% research tuition: [the history](docs/SCROOGE_HISTORY.md). The concluded practice record is archived at [forward-test-100/](https://github.com/BrockStar3540/mr-scrooge-v6/tree/main/forward-test-100).
-<!-- LIVE_BALANCE_END -->
-
----
-
-## What's running now
-
-*As of 2026-10-28. Live statuses sit in [`config/cells/`](config/cells), and every seat change is in the governor ledger.*
+## The final numbers
 
 | | |
 |---|---|
-| **Account** | OANDA live, $2,500 stake since 2026-07-29; NAV about $1,055 on 2026-10-28 (every trade in [`livelog/`](livelog/)). The 100-trade practice test ended at +10.54% and set up the cutover ([report](docs/FORWARD_TEST_100_REPORT.md)). |
-| **Book** | 18 pairs × 3 sessions (Asia, London, New York). 1,715 setups: 1,621 stamp as shadows, 77 are retired. **14 ACTIVE + 3 PROBE** hold live seats. |
-| **Entries** | A seat trades only when its setup fires: explicit, mechanical conditions on standard indicators. No setup, no trade. |
-| **Exit** | Server-side stop of 40 / 50 / 60 pips, sized to the session's typical swing. Two-phase ratchet: at +5 it locks +4, then every +2 it steps up to lock peak −2 (+7 locks +5, +9 locks +7). No take-profit and no timeout. |
-| **Poppers** | Each parent hangs a grid of same-direction add-on trades at 25 / 35 / 45 / 55 pips adverse. Each has its own 60p stop and the same ratchet. Grids fire only while the book holds fewer than 4 trades, and they retire when the parent closes. |
-| **Risk** | 4% of balance in margin per trade on every seat (full-size seats were cut to the probe size on 2026-11-07; before that ACTIVE seats used 20% and PROBE seats 0.20× of it). Max 8 open trades, max 4 per currency direction, 160% total margin budget. The stale-red reaper is ON at 24 hours, any red, since 2026-11-07 (it was off from 11-01, ran at 4 hours from 10-28 and at 24 hours from 10-01, 72 before that). |
-| **Public data** | Every live trade with entry, stop and exit ([`trades_detail`](livelog/detail/trades_detail_2026-10-28.csv)); the raw OANDA exports of the [live](livelog/detail/oanda_live_transactions_2026-02-21_to_2026-10-28.csv) and [practice](livelog/detail/oanda_practice_transactions_2026-02-21_to_2026-07-28.csv) accounts; every simulated shadow episode ([registry](research/registry/README.md)). |
+| **Real money put in** (net, Feb 21 to Jul 28, 2026) | $2,796.36 |
+| **Left at the last broker reading** (Dec 19, 2026, no trades open) | $726.22 |
+| **Real money lost** | **−$2,070.14 (−74%)** |
+| Real trades closed | 1,739 (524 before V6, 1,215 on V6) |
+| V6 win rate | **78.2%** (950 wins, 265 losses), and it still lost |
+| Practice money lost first (V1 to V6) | $100,000 → $18,422, with a low of $15,598 |
+
+[![the live account](livelog/equity.svg)](livelog/trades.csv)
+
+**V6 on real money, month by month** (realized P/L; the account started at $2,500 on July 29)
+
+| Month | Trades | Win rate | Realized |
+|---|---:|---:|---:|
+| Jul (3 days) | 79 | 70% | −$200.58 |
+| Aug | 304 | 84% | −$213.04 |
+| Sep | 364 | 79% | −$776.85 |
+| Oct | 366 | 74% | −$180.48 |
+| Nov | 84 | 79% | −$273.13 |
+| Dec | 18 | 83% | −$3.45 |
+| **Total** | **1,215** | **78.2%** | **−$1,647.53** |
+
+Overnight financing and small adjustments took about another $126, which brings the V6 stake from $2,500 to $726.22. The $296.36 lost before V6 makes up the rest. December looks calm only because the bot was betting much less: size was cut to 4% per trade on November 7 and few setups were still allowed to trade. V6 never had a winning month.
+
+Every trade is in [`livelog/trades.csv`](livelog/trades.csv), and the raw broker exports are in [`livelog/detail/`](livelog/detail/).
+
+## What it cost besides money
+
+- **Time.** 312 days, from the first design conversation on February 14, 2026 to the shutdown on December 23.
+- **Work.** Six versions. About 1,200 working commits, plus some 5,500 automatic ones from V6's hourly record-keeping. 66 test files and 146 numbered entries in the [Book of Bugs](docs/BOOK_OF_BUGS.md).
+- **Ideas.** 40 strategy families and 1,869 setups scored, plus the machine-learning models, exit designs, time filters and position grids listed under [what we falsified](#what-we-falsified).
+- **Energy.** Hundreds of hours and millions of paid AI-coding tokens, by one person with no fund or company behind it. We never kept a full bill for those hours, tokens and servers, so the $2,070 is the trading loss only. The real cost was higher.
+
+## Why we think we could never really win
+
+**1. We could tell when price would move, and how far, but never which way.** We kept arriving at the same finding, version after version. Our indicators carried real information about how much the market would move. On direction, for the pairs we traded and the data we had, they were a coin flip.
+
+**2. The spread was bigger than the edge.** By OANDA's own estimate we paid **$2,181 in spread** on 3,214 real-money fills through October 28. Our entire loss to that date was **$1,739**. Before the spread the bot was close to break-even, maybe slightly ahead. After costs it was a steady loser. Our cleanest test said the same: Sharpe 1.26 before costs, 0.03 after.
+
+**3. The win rate fooled us.** Winning 78% of the time feels like winning. But the average win was **$3.71** and the average loss was **$19.51**, so we needed to win **84%** just to break even. We were selling insurance too cheaply: many small premiums, then a claim that ate them all.
+
+**4. The losses came together.** When the market moved hard against one position it usually moved against several. In the 1,170-trade study, the ten worst days added up to more than the whole net loss.
+
+**5. Fixing the exits could not fix the entries.** We tried tight stops, wide stops, ratchets, time limits, fixed targets and add-on grids. Replayed on our real trades, the best version still lost about 950 pips. An exit only changes the shape of the result. It cannot add an edge that the entry doesn't have.
+
+**6. Our simulator was kinder than the market.** It overstated real fills by about 2.9 pips a trade. Setup by setup, its scores had almost nothing to do with real results (correlation 0.07).
+
+**7. Search long enough and luck looks like skill.** With 1,869 setups on trial, some will look great by chance. Even our 100-trade practice test (+10.54%, 90 wins) turned out to be a good stretch, not proof. Real money started the same day the test ended, and lost.
+
+By the end, the bot's own rules agreed with us. They only let a setup keep a full seat if its real trades earned it, and on the last day **no setup had one**: 3 were on small probation and 1,866 were benched or retired.
+
+**What this doesn't prove.** It doesn't prove nobody can beat forex. It shows that we couldn't, with price-based signals, at retail spreads, with a small account. The last experiment, the [bad-day gate](docs/LIVE_TEST_BAD_DAY_GATE.md), never reached the 150 trades it needed: 35 trades closed after it went live, for −$13.27. It ends undecided.
+
+## If you're building one of these
+
+- Work out the spread first. If your edge before costs isn't several times the spread, stop there.
+- Ignore win rate on its own. Multiply it by the size of the wins and the losses.
+- Judge only on real broker fills, and distrust any simulator that hasn't been checked against them.
+- Count every idea you tried, not just the one that worked.
+- 100 good trades is not proof.
+
+---
+
+# How it worked
+
+*The rest of this page describes the bot as it stood when it was running. It is kept for reference, so "live" below means "until December 23, 2026".*
+
+| | |
+|---|---|
+| **Account** | OANDA, real money from 2026-07-29 with a $2,500 stake. |
+| **Book** | 18 pairs × 3 sessions (Asia, London, New York). 1,869 setups at the end: 1,789 shadows, 77 retired, 3 PROBE, 0 ACTIVE. |
+| **Entries** | A seat traded only when its setup fired: explicit, mechanical conditions on standard indicators. No setup, no trade. |
+| **Exit** | Server-side stop of 40 / 50 / 60 pips, sized to the session's typical swing. Two-phase ratchet: at +5 it locked +4, then every +2 it stepped up to lock peak −2. No take-profit. |
+| **Poppers** | Each parent hung a grid of same-direction add-on trades at 25 / 35 / 45 / 55 pips adverse, each with its own 60-pip stop and the same ratchet. |
+| **Risk** | 4% of balance in margin per trade from 2026-11-07 (20% for full seats before that). Max 8 open trades, max 4 per currency direction. |
 
 ## How a setup keeps its seat
 
-**The standard, live since 2026-10-21.** The earlier governor promoted and demoted on simulated results. The simulation didn't match real trading:
+**The standard, used from 2026-10-21.** The earlier governor promoted and demoted on simulated results. The simulation didn't match real trading:
 - Across the 75 setups with both simulated and real cycles, the correlation between them was **0.07**.
 - The two agreed on whether a setup made money **37 times out of 75**.
 - The simulation never showed the deep losing cycles that cost real money.
@@ -87,12 +129,12 @@ Code: [`ops/standard.py`](ops/standard.py) (scoring), [`ops/governor.py`](ops/go
 
 ![The tape: practice-account balance from $100k through the $15,598 low](docs/images/account_tape.svg)
 
-- **The tuition, V1 to V4 (Mar–Jul 2026).** A $100,000 practice account fell to **$15,598, −84%**. Five versions of increasingly careful research couldn't out-predict the market: entry features predicted *when* and *how far* price moves, never *which way* (0 of 144 feature×cell combinations carried direction). The complete raw broker export, 11,564 transactions, is public in [the archive](https://www.dropbox.com/scl/fo/uyjwoj274ndzqg98ol72p/AEB6zn4q-jFexhZxVmYFRyc?rlkey=a06ocaqxuyz4at1dfkjmww1i9&st=kup4s0x9&dl=0) under `proof-of-tape/`.
+- **The tuition, V1 to V4 (Mar–Jul 2026).** A $100,000 practice account fell to **$15,598, −84%**. Five versions of increasingly careful research couldn't out-predict the market: entry features predicted *when* and *how far* price moves, never *which way* (0 of 144 feature×cell combinations carried direction). The complete raw broker export, 11,564 transactions, is public in [the archive](https://github.com/BrockStar3540/mr-scrooge-archive) under `proof-of-tape/`.
 - **V5 and V6, the measurement turn.** Broker fills became the only truth. Wide stops replaced a survivorship-biased tight-stop dial-in, and every strategy became a shadow that had to earn a seat.
 - **The 100-trade practice test (2026-07-16 → 07-29).** $16,665 → $18,421, **+10.54%, 90 wins / 10 losses**, pre-registered endpoint ([protocol](docs/FORWARD_TEST_PROTOCOL.md), [report](docs/FORWARD_TEST_100_REPORT.md), [tape](forward-test-100/)). As registered, the same code went live with $2,500.
 - **Live (07-29 →).** An autonomous governor promoted and demoted on simulated evidence, and the live account drew down; the record above shows every trade. On 10-12 the book was cut to its proven seats. On 10-21 the simulator lost its vote: the seats became every setup at **85%+ cycle wins with positive pips over 5+ real cycles**, plus three practice-test winners that had never traded live, and the broker-truth standard took over. On 10-28 the ratchet was tightened to lock +4 at +5 (parents and poppers; poppers had never actually had the early lock) and the reaper went from 24 hours to 4: we're back to dialing in the exit ([6.31.0](CHANGELOG.md)).
 
-Every version, the edge hunt and the wide-stop turn: [History V1→V6](docs/SCROOGE_HISTORY.md). Every defect and dead end, on purpose: [Book of Bugs](docs/BOOK_OF_BUGS.md) (B-001 → B-145).
+Every version, the edge hunt and the wide-stop turn: [History V1→V6](docs/SCROOGE_HISTORY.md). Every defect and dead end, on purpose: [Book of Bugs](docs/BOOK_OF_BUGS.md) (B-001 → B-146).
 
 ## What we falsified
 
@@ -110,14 +152,14 @@ On retail OANDA majors, no price-*prediction* edge cleared cost ([paper](docs/pa
 | Popper grids (10 rounds) | the gross harvest is real; the toll is bigger in simulation ([paper](docs/papers/PAPER_party_package_scale_in_2026-07-19.md)) |
 | Simulator-scored promotion | per-setup correlation with real fills 0.07; replaced by the broker-truth standard (2026-10-21) |
 | The old evidence bar, deflated | median deflated Sharpe 0.00: its selection measured the search ([issue #9](https://github.com/BrockStar3540/mr-scrooge-v6/issues/9), [registry](research/registry/README.md)) |
-| Skip the bad days (Thu/Fri/event days), exempt the families that hold up | the pattern shows in the record but is not distinguishable from random day-skipping (about 5%); exemptions picked in advance did worse out of sample. **Running live as a pre-registered experiment** ([test](docs/LIVE_TEST_BAD_DAY_GATE.md)) |
+| Skip the bad days (Thu/Fri/event days), exempt the families that hold up | the pattern shows in the record but is not distinguishable from random day-skipping (about 5%); exemptions picked in advance did worse out of sample. **Ran live as a pre-registered experiment and ended undecided at 35 trades** ([test](docs/LIVE_TEST_BAD_DAY_GATE.md)) |
 | Tighter stops (×0.3 to ×0.75, or a flat 3 to 10 pips) | replay of 1,170 real entries: −1,745 to −2,335 pips against −1,380 for the live stops ([theory](docs/papers/PAPER_insurance_seller_theory_2026-11-13.md)) |
 
-## The theory, and the live test
+## The theory, and the last test
 
 **V6 is an insurance seller.** 78% of trades win, but the average win is +8.7 pips and the average loss is −40.4, so break-even needs a **82.3%** win rate: the book is about **4.3 points short**. The losses cluster (the ten worst days are 108% of the net loss), so the only ways to win are a direction signal worth about +4.3 points of win rate, or fewer and smaller claims. Tighter stops and fixed targets lose in replay; the 24-hour reaper helped. [Read the theory and every lever we tested.](docs/papers/PAPER_insurance_seller_theory_2026-11-13.md)
 
-**Live since 2026-11-13: the bad-day gate** skips new entries on FX trading Thursdays, Fridays and listed event days, except four families that held up on those days. Pass/fail was frozen before the first gate-era trade: keep it only if the kept trades are positive and beat random day-skipping (p < 0.05) over 150 trades or 12 weeks. [The live test](docs/LIVE_TEST_BAD_DAY_GATE.md) and its [scorer](research/tools/gate_test.py). Also running: the [entry-filter forward test](docs/FORWARD_TEST_FILTERS_2026-11-10.md), six rules registered on 2026-11-10.
+**From 2026-11-13: the bad-day gate** skipped new entries on FX trading Thursdays, Fridays and listed event days, except four families that held up on those days. Pass/fail was frozen before the first gate-era trade: keep it only if the kept trades are positive and beat random day-skipping (p < 0.05) over 150 trades or 12 weeks. [The live test](docs/LIVE_TEST_BAD_DAY_GATE.md) and its [scorer](research/tools/gate_test.py). Also registered, and never finished: the [entry-filter forward test](docs/FORWARD_TEST_FILTERS_2026-11-10.md), six rules registered on 2026-11-10.
 
 ## Red for hours, not days
 
@@ -138,15 +180,15 @@ A local control panel (`127.0.0.1:8084`; set `DASHBOARD_HOST` to [bind elsewhere
 | 🧪 **[Live test](docs/LIVE_TEST_BAD_DAY_GATE.md)** | the bad-day gate, its pre-registered pass/fail rule, and the entry-filter forward test |
 | 🧭 **[Research Program](docs/RESEARCH_PROGRAM.md)** | the falsification method and open dockets |
 | 🤖 **[Governor](docs/GOVERNOR.md)** | the promote/demote machinery, the rails, the ledger, the switches |
-| 🧮 **[Hypothesis registry](research/registry/README.md)** | every setup ever scored and every decision, refreshed hourly, plus the [deflated Sharpe / PBO test](research/deflation/PREREGISTRATION.md) |
+| 🧮 **[Hypothesis registry](research/registry/README.md)** | every setup ever scored and every decision, frozen at shutdown, plus the [deflated Sharpe / PBO test](research/deflation/PREREGISTRATION.md) |
 | 📜 **[History V1→V6](docs/SCROOGE_HISTORY.md)** | every version, the edge-hunt arc, the survivorship turn |
 | 🗃️ **Code history V1–V5** | full git history of every retired version, secret-redacted: [V1+V2](https://github.com/BrockStar3540/mr-scrooge-v1) · [V3](https://github.com/BrockStar3540/mr-scrooge-v3-archive) · [V4](https://github.com/BrockStar3540/mr-scrooge-v4-archive) · [V5](https://github.com/BrockStar3540/mr-scrooge-v5-archive) |
-| 🐛 **[Book of Bugs](docs/BOOK_OF_BUGS.md)** | B-001 → B-145 |
+| 🐛 **[Book of Bugs](docs/BOOK_OF_BUGS.md)** | B-001 → B-146 |
 | 📄 **[Papers](docs/papers/)** | the full paper index |
 | 🔬 **[Research & data index](research/README.md)** | corpora, retired modules, the strategy graveyard |
-| 📦 **[The Archive](https://github.com/BrockStar3540/mr-scrooge-archive)** | papers, session notes, backtests with errata, and `proof-of-tape/` Moved to GitHub 2026-10-28; corpora are [release downloads](https://github.com/BrockStar3540/mr-scrooge-archive/releases/tag/research-corpora-2026-07-29); [Dropbox mirror](https://www.dropbox.com/scl/fo/uyjwoj274ndzqg98ol72p/AEB6zn4q-jFexhZxVmYFRyc?rlkey=a06ocaqxuyz4at1dfkjmww1i9&st=kup4s0x9&dl=0). |
+| 📦 **[The Archive](https://github.com/BrockStar3540/mr-scrooge-archive)** | papers, session notes, backtests with errata, and `proof-of-tape/`; corpora are [release downloads](https://github.com/BrockStar3540/mr-scrooge-archive/releases/tag/research-corpora-2026-07-29). |
 | ⚙️ **[Setup](docs/SETUP.md)** | install from zero on an OANDA **practice** account |
-| 🤝 **[Contributing](CONTRIBUTING.md)** | outside ideas welcome, through the same gauntlet ours face |
+| 🤝 **[Contributing](CONTRIBUTING.md)** | closed: the project is no longer maintained |
 
 ## ☕ Support this work
 
@@ -156,11 +198,11 @@ Built in the open over hundreds of hours and millions of paid AI-coding tokens, 
 
 ---
 
-> ⚠️ **This bot trades real money, and its live record is shown above as it stands. Not financial advice. Leveraged forex can lose more than your deposit. If you run this, the outcomes are yours.**
+> ⚠️ **This bot lost real money and is no longer maintained. Not financial advice. Leveraged forex can lose more than your deposit. If you run this, the outcomes are yours.**
 
 ## Development
 
-V6 is the live trader. Since cutover, changes are fixes and seat-policy changes, each recorded in the Book of Bugs or the governor ledger. New strategy machinery goes to **Mr. Scrooge V7**.
+Development ended on 2026-12-23. There will be no V7, no fixes and no support. You are welcome to fork it under the Apache-2.0 license; the notes below are for anyone who does.
 
 **The pipe guard (required for contributors), once per clone:**
 

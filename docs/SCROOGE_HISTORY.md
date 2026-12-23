@@ -304,6 +304,21 @@ lock a stop within a spread of entry.
 
 ---
 
+## The end (2026-12-23)
+
+V6 went live on real money on 2026-07-29 with $2,500 and closed 1,215 trades: 78.2% winners, **−$1,647.53** realized,
+$726.22 left at the last broker reading (2026-12-19, no trades open). Counting the small live account that ran before V6,
+$2,070.14 of $2,796.36 was lost. No month was profitable. On the last day the governor's own standard had no setup in a full
+seat: 0 ACTIVE, 3 PROBE, 1,789 SHADOW, 77 DISABLED.
+
+- **Falsified:** the whole premise. On these pairs, at retail cost, with price-based signals, there was no edge that cleared the
+  spread. OANDA's estimate of spread paid through 2026-10-28 ($2,181) is larger than the entire net loss to that date ($1,739).
+- **Undecided:** the bad-day gate and the entry-filter forward test. Neither reached its registered sample.
+- **Decision:** shut down for good, not paused. The bot was stopped and removed from its server. No V7.
+- **Write-up:** the full accounting and the reasons are in the [README](../README.md).
+
+---
+
 ## Public code history (V1–V5)
 
 Published 2026-10-27. Each repo carries its version's **complete git history**: every commit,
